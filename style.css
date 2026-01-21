@@ -1,0 +1,40 @@
+body{
+    background-color: lightpink;
+     cursor: url(./images/cursor.png), auto;
+     overflow: hidden;
+}
+#heading{
+    font-size: 40px;
+    color: red;
+    text-shadow: 6px 8px 3px goldenrod;
+    text-align: center;
+    font-family: cursive;
+}
+#data{
+    width: 300px;
+    border-radius: 20px;
+    font-size: 20px;
+}
+#para{
+    margin-left: 18px;
+    font-size: 20px;
+    color: rgb(208, 61, 142);
+}
+#content{
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#image{
+    width: 500px;
+}
+
+#goodBye{
+    color: red;
+    text-shadow: 6px 8px 3px goldenrod;
+    font-family: cursive;
+    font-size: 22px;
+    
+    
+}
